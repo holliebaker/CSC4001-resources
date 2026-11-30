@@ -1474,7 +1474,7 @@
     "href": "CSC4001-S17-IPC.html#objectives",
     "title": "Intr-Process Communication",
     "section": "Objectives",
-    "text": "Objectives\n\nExplain why inter-process communication is needed, and why it must be facilitated by the OS.\nGive an overview of IPC mechanisms, including how they work and their advantages and disadvantages. ::: notes\nDescribe what POSIX is, and state some of the things it defines.\nUse POSIX pipes to give the output from one process as the input of another. :::"
+    "text": "Objectives\n\nExplain why inter-process communication is needed, and why it must be facilitated by the OS.\nGive an overview of IPC mechanisms, including how they work and their advantages and disadvantages.\n\n\n\nDescribe what POSIX is, and state some of the things it defines.\nUse POSIX pipes to give the output from one process as the input of another."
   },
   {
     "objectID": "CSC4001-S17-IPC.html#recap-scheduling",
@@ -1503,6 +1503,34 @@
     "title": "Intr-Process Communication",
     "section": "Recap: process protection",
     "text": "Recap: process protection\n\nRecall that each process is owned by a user.\nA user can mess with their own processes, but not the processes of other users.\nProvides security.\nA special user, called root can mess with the processes of all users.\nThe MMU also provides a hardware solution to prevent one process from accessing another process’s memory."
+  },
+  {
+    "objectID": "CSC4001-S17-IPC.html#question-1",
+    "href": "CSC4001-S17-IPC.html#question-1",
+    "title": "Intr-Process Communication",
+    "section": "Question 1",
+    "text": "Question 1\nThe Traditional Unix scheduler\n\nA. prioritise processes that have used less CPU recently.\nB. recomputes process priorities every 500ms\nC. Scales well to large numbers of processes"
+  },
+  {
+    "objectID": "CSC4001-S17-IPC.html#question-2",
+    "href": "CSC4001-S17-IPC.html#question-2",
+    "title": "Intr-Process Communication",
+    "section": "Question 2",
+    "text": "Question 2\nWhich of these is not one of the coffman conditions\n\nA. requiring exclusive access to a resource\nB. a resource needs to be returned in the same state it was left in.\nC. process hangs onto a resource while waiting for another\nD. it is not possible to take a resource away"
+  },
+  {
+    "objectID": "CSC4001-S17-IPC.html#question-3",
+    "href": "CSC4001-S17-IPC.html#question-3",
+    "title": "Intr-Process Communication",
+    "section": "Question 3",
+    "text": "Question 3\nWhich of the following statements about Dijkstra’s banker algoritm is false.\n\nA. Requires a fixed number of processes and a fixed number of resources\nB. Requires an order to be placed on resources, so a process cannot pick up B before A\nC. a request is only granted if it is both feasible and safe.\n\nCautious approach that can result in inefficient use of resources."
+  },
+  {
+    "objectID": "CSC4001-S17-IPC.html#question-4",
+    "href": "CSC4001-S17-IPC.html#question-4",
+    "title": "Intr-Process Communication",
+    "section": "Question 4",
+    "text": "Question 4\nThe OS rovides memory protection. in C++ if you try to do this, what happens?\nint numbers[6] = {1, 2, 3, 5, 7, 13};\ncout &lt;&lt; numbers[6] &lt;&lt; endl;\n\nA. It’ll print 13.\nB. It will raise a segmentation fault because you are trying to read an element out of range.\nC. It’ll print some nonsense from the location of memory immediately after numbers[5], which is the last element.\n\n\nIf you have gone past apage boundary, it’ll raise a segmentation fault. Sometimes it’ll let you away with it because the memory is still in a page you are allowed to access. Sometimes it’ll segfault because the part of memory you are trying to read has different permissions. In short: all bets are off!\nhttps://stackoverflow.com/questions/42611564/in-c-working-in-linux-when-will-accessing-arrays-out-of-bounds-cause-a-seg-fau"
   },
   {
     "objectID": "CSC4001-S17-IPC.html#inter-process-communication-1",
@@ -1635,7 +1663,7 @@
     "href": "CSC4001-S17-IPC.html#semaphores-2",
     "title": "Intr-Process Communication",
     "section": "Semaphores",
-    "text": "Semaphores\n\nProvide synchronisation and mutual exclusion.\nE.g., a train arrives at a Railway Semaphore,\n\n\n\n\nAttempts to lower (wait) for the Semaphore,\nAnother train is using the track, so the operation is blacked and the train must wait.\nWhen track becomes free, semaphore is raised (signalled),\nTrain lowers the semaphore and use the track,\nWhen finished, semaphore is raises."
+    "text": "Semaphores\n\nProvide synchronisation and mutual exclusion.\nE.g., a train arrives at a Railway Semaphore,\n\n\n\n\nAttempts to lower (wait) for the Semaphore,\nAnother train is using the track, so the operation is blocked and the train must wait.\nWhen track becomes free, semaphore is raised (signalled),\nTrain lowers the semaphore and uses the track,\nWhen finished, semaphore is raised again."
   },
   {
     "objectID": "CSC4001-S17-IPC.html#semaphores-vs-signals",
