@@ -6,12 +6,14 @@ format:
   revealjs:
     theme: simple
     css: ./style.css
+    smaller: true
 ---
 
 ## Objectives
 
 - Explain why **inter-process communication** is needed, and why it must be facilitated by the OS.
 - Give an overview of **IPC mechanisms**, including how they work and their advantages and disadvantages.
+
 ::: notes
 - Describe what **POSIX** is, and state some of the things it defines.
 - Use **POSIX pipes** to give the output from one process as the input of another.
@@ -76,6 +78,60 @@ As well as **scheduling processes**, the OS also has to:
 - The MMU also provides a hardware solution to prevent one process from accessing another process's memory.
 :::
 
+## Question 1
+
+The Traditional Unix scheduler
+
+- A. prioritise processes that have used less CPU recently.
+
+- B. recomputes process priorities every 500ms
+
+- C. Scales well to large numbers of processes
+
+## Question 2
+
+Which of these is not one of the coffman conditions
+
+- A. requiring exclusive access to a resource
+
+- B. a resource needs to be returned in the same state it was left in. 
+
+- C. process hangs onto a resource while waiting for another
+
+- D. it is not possible to take a resource away
+
+## Question 3
+
+Which of the following statements about Dijkstra's banker algoritm is false.
+
+- A. Requires a fixed number of processes and a fixed number of resources
+
+- B. Requires an order to be placed on resources, so a process cannot pick up B before A
+
+- C. a request is only granted if it is both feasible and safe.
+
+- 4. Cautious approach that can result in inefficient use of resources.
+
+## Question 4
+
+The OS rovides memory protection. in C++ if you try to do this, what happens?
+
+```c++
+int numbers[6] = {1, 2, 3, 5, 7, 13};
+cout << numbers[6] << endl;
+```
+
+- A. It'll print `13`.
+- B. It will raise a segmentation fault because you are trying to read an element out of range.
+- C. It'll print some nonsense from the location of memory immediately after `numbers[5]`, which is the last element.
+
+::: notes
+If you have gone past apage boundary, it'll raise a segmentation fault. Sometimes it'll let you away with it because the memory is still in a page you are allowed to access. Sometimes it'll segfault because the part of memory you are trying to read has different permissions. In short: all bets are off!
+
+https://stackoverflow.com/questions/42611564/in-c-working-in-linux-when-will-accessing-arrays-out-of-bounds-cause-a-seg-fau
+:::
+
+
 # Inter-process communication
 
 ## Inter-process communication
@@ -107,8 +163,11 @@ As well as **scheduling processes**, the OS also has to:
 - Choose **two** IPC mechanisms, e.g., `files` vs `semaphores`
   - Give a brief description of each
   - Compare and contrast: where used, benefits and drawbacks.
+
+# Nex Time
+
+The design process
   
-::: notes
 ## Files
 
 ::::: columns-2
@@ -388,10 +447,10 @@ As well as **scheduling processes**, the OS also has to:
 ::::: columns-2
 ::: column
 - Attempts to **lower** (*wait*) for the Semaphore,
-- Another train is using the track, so the operation is blacked and the train must wait.
+- Another train is using the track, so the operation is blocked and the train must wait.
 - When track becomes free, semaphore is **raised** (*signalled*),
-- Train **lowers** the semaphore and use the track,
-- When finished, semaphore is **raises**.
+- Train **lowers** the semaphore and uses the track,
+- When finished, semaphore is **raised** again.
 
 :::
 ::: column
@@ -476,7 +535,6 @@ As well as **scheduling processes**, the OS also has to:
 - What does POSIX stand for?
 - *Pipes* are part of POSIX, find five other things included in the POSIX standard that we've discussed in this module.
 - Is the OS you are running POSIX compliant (or partially POSIX compliant)?
-:::
 
 ## Next time
 
