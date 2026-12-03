@@ -2023,60 +2023,18 @@
     "text": "Task (5 minutes)\nIn your teams, come up with some functional and non functional requirements for an AI toilet."
   },
   {
-    "objectID": "CSC4001-S18-Toasters.html#waterfall-methodology",
-    "href": "CSC4001-S18-Toasters.html#waterfall-methodology",
+    "objectID": "CSC4001-S18-Toasters.html#waterfall",
+    "href": "CSC4001-S18-Toasters.html#waterfall",
     "title": "System Design",
-    "section": "Waterfall methodology",
-    "text": "Waterfall methodology\n\n\n\n\n\n\n\n\nTO DO I copy/pasted Ed’s image, please can you write out all the text that appears on that diagram? Thanks! ))"
+    "section": "Waterfall",
+    "text": "Waterfall\n\n\n\nEasy to use\nLinear\nDisciplined\nThorough documentation\n\n\n\n\n\nThe core five steps of the development cycle fit nicely into what is known as the waterfall method. The waterfall method describes the process as being linear, with each stage feeding into the next until you have finished/completed.\nThe first formal description of the waterfall model is often cited as a 1970 in an article by Winston Royce. The method was adapted from the construction and manufacturing industries where changing plans later down the line, particularly on highly physical and structured, labour-intensive projects can be practically impossible or dangerously expensive. Therefore, to ensure everything goes to plan, significant effort is spent up-front and throughout in collecting thorough documentation and evidence of satisfactory completion as you proceed through each stage.\nTypically in the waterfall method the team should only move onto the next phase if the preceding phase is reviewed and verified. So, only when you have determined that the plan is feasible and will satisfy customer/internal/stakeholder requirements, will you then proceed to design in full, ensuring the “why” answered by the plan now has a suitable and feasible “how” answered by the design.\nWhen things go wrong or change, the waterfall approach is to either step back to the previous stage, or, under the “V” variation, cut back across to the corresponding point before implementation, so testing jumps back to design, and delivery jumps back to planning, under the typical five stage model (or sometimes a seven stage model, as shown). The rationale is that an issue with implementation is not the fault of the implementation, you were trusted to do your job, but the fault of an insufficient design. Similarly, failing in testing is the fault of either mistakes in implementation, or a mismatch between the testing and the expectations of the designs. Rather than waste time trying to square a circle, step back to figure out how to actually resolve the underlying problem, not the symptom it emerged as."
   },
   {
-    "objectID": "CSC4001-S18-Toasters.html#advantages",
-    "href": "CSC4001-S18-Toasters.html#advantages",
+    "objectID": "CSC4001-S18-Toasters.html#agile",
+    "href": "CSC4001-S18-Toasters.html#agile",
     "title": "System Design",
-    "section": "Advantages",
-    "text": "Advantages\n\nSimplicity: Easy to understand, plan, and manage due to its rigid structure.\nUpfront Planning: Costs, timelines, and resources can be accurately estimated early on.\nClear Milestones: Progress is easily measurable as each phase has a defined start and end.\nStrong Documentation: Creates a clear project record and knowledge base for future reference."
-  },
-  {
-    "objectID": "CSC4001-S18-Toasters.html#disadvantages",
-    "href": "CSC4001-S18-Toasters.html#disadvantages",
-    "title": "System Design",
-    "section": "Disadvantages",
-    "text": "Disadvantages\n\nInflexible: Highly resistant to change—if requirements change mid-project, it requires extensive, costly rework of previous phases.\nLate Feedback: The customer only sees a working product and provides final feedback after the entire build is complete.\nHigh Risk: Major errors (e.g., misunderstanding requirements) are often discovered late in the testing phase, making them expensive to fix.\nLong Delivery: No working product is delivered until the very end."
-  },
-  {
-    "objectID": "CSC4001-S18-Toasters.html#agile-methodology",
-    "href": "CSC4001-S18-Toasters.html#agile-methodology",
-    "title": "System Design",
-    "section": "Agile Methodology",
-    "text": "Agile Methodology\n\n\n\n\n\n\n\n\nTO DO as above, image description, please, and thank you."
-  },
-  {
-    "objectID": "CSC4001-S18-Toasters.html#the-agile-manifesto",
-    "href": "CSC4001-S18-Toasters.html#the-agile-manifesto",
-    "title": "System Design",
-    "section": "The Agile Manifesto",
-    "text": "The Agile Manifesto\n\nIndividuals and interactions over processes and tools\nWorking software over comprehensive documentation\nCustomer collaboration over contract negotiation\nResponding to change over following a plan"
-  },
-  {
-    "objectID": "CSC4001-S18-Toasters.html#scrum",
-    "href": "CSC4001-S18-Toasters.html#scrum",
-    "title": "System Design",
-    "section": "SCRUM",
-    "text": "SCRUM\n\nTeams prioritise and break down projects into goals\nWork in time-boxed, iterative cycles called sprints\nSize of goals are estimated in “points”, using Fibbonacci numbers\nTeams estimate how many “points” they can complete in one sprint, aiming for no rollover.\nTeams of 7 plus or minus two\nDaily “stand-up” meetings, sprint planning, review and retrospectives.\nTeams are self managing and have all the skills to do the job, scrum master’s job is not to manage but remove barriers."
-  },
-  {
-    "objectID": "CSC4001-S18-Toasters.html#advantages-1",
-    "href": "CSC4001-S18-Toasters.html#advantages-1",
-    "title": "System Design",
-    "section": "Advantages",
-    "text": "Advantages\n\nHigh Adaptability: Teams can quickly and easily respond to changing requirements, market conditions, or customer feedback, even late in development.\nReduced Risk: Frequent delivery of working increments allows defects and problems to be detected and fixed early, preventing minor issues from escalating.\nIncreased Team Morale: Self-organizing teams have greater autonomy and ownership, leading to higher engagement and productivity."
-  },
-  {
-    "objectID": "CSC4001-S18-Toasters.html#disadvantages-1",
-    "href": "CSC4001-S18-Toasters.html#disadvantages-1",
-    "title": "System Design",
-    "section": "Disadvantages",
-    "text": "Disadvantages\n\nLack of Predictability: The flexible scope and short-term planning make it difficult to accurately predict the final cost, schedule, and complete feature set at the start.\nRisk of Scope Creep: The emphasis on accepting change can, without strong product ownership, lead to uncontrolled additions of features, which balloon the project’s scope.\nHigh Dependency on Customer: Success relies heavily on the Product Owner or client being available and committed to providing timely, clear feedback throughout every iteration."
+    "section": "Agile",
+    "text": "Agile\n\n\n\nOpen to change\nAdaptable\nFast\nCustomer feedback integration\nContinuous improvement\n\n\n\n\n\nKey concerns with the waterfall approach is that you are unable to exploit parallelism (as much), and are not providing an incremental delivery (since waterfall is “done when it’s done”). In this space, the “agile” method emerged as an approach that emphasised short, closed development loops, cycling through these same key development stages until complete. This was coined under the “Agile Manifesto” in 2001, though just like waterfall there are early citations of this approach dating to the 1970s, and anecdotal evidence for both being done in the 1950s.\nRather than return to the previous step, or jumping back to a fixed point, the “agile” approach is generally to continue through to the next cycle, and start over again (but hopefully a little wiser). Of course, as with “waterfall”, there are actually many, many variations that are called “agile”, but they generally share this cyclic structure.\nThe original manifesto proposed the agile approach to software development as being about flexible and adaptable project management in the face of to changing circumstances (in particular, changing customer requirements and upcoming deadlines). This views software development as an iterative process, but one where the goal of each iteration is to produce a working product (or, more typically, working “parts” of a working product that coalesce into, eventually, an “MVP” that represents a working product, before eventually iterating more until completion).\nTherefore, the focus in agile is on making small, incremental changes, which therefore means when problems arise or circumstances change, it is not too costly to abandon work and/or start iterating on the product (or feature) again."
   },
   {
     "objectID": "CSC4001-S18-Toasters.html#not-a-panacea",
@@ -2104,7 +2062,14 @@
     "href": "CSC4001-S18-Toasters.html#here-endeth-the-databases-side-rant",
     "title": "System Design",
     "section": "Here endeth the databases side rant",
-    "text": "Here endeth the databases side rant\n\nBecause Ed literally has a whole module about it. You’re gonna love it, especially the normalisation. ;)"
+    "text": "Here endeth the databases side rant"
+  },
+  {
+    "objectID": "CSC4001-S18-Toasters.html#until-semester-2",
+    "href": "CSC4001-S18-Toasters.html#until-semester-2",
+    "title": "System Design",
+    "section": "Until Semester 2…",
+    "text": "Until Semester 2…\nBecause Ed literally has a whole module about it. You’re gonna love it, especially the normalisation!"
   },
   {
     "objectID": "CSC4001-S18-Toasters.html#sequence-diagram",
