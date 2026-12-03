@@ -232,82 +232,57 @@ In your teams, come up with some functional and non functional requirements for 
 fig-alt="Ai slop loo" width="40%"}
 :::
 
-
 # Software development methodologies
 
-## Waterfall methodology
+## Waterfall
 
-::: cell-output-display
-![](./assets/waterfall.png){fig-align="center"
-fig-alt="Diagram representing waterfall methodology" width="40%"}
+::: columns
+::: column
+- Easy to use
+- Linear
+- Disciplined
+- Thorough documentation
+:::
+:::column
+![](./assets/waterfall.png){ fag.alt="A V-Shaped Waterfall Cycle. The left side of the V contains three descending labels: 'Concept of Operations' at the start, followed by 'Requirements and Architecture', and then 'Detailed Design' at the bottom of this side. The right side has three ascending labels: starting with 'Integration, Test, and Verification', with 'System Verification and Validation' in the middle, and ending at 'Operation and Maintenance' at the top. Along the bottom, connecting the two sides, is 'Implementation'. Arrows for 'Project Definition' and 'Project Test and Integration' show the direction of progress on either side, and an arrow for 'Verification and Validation' points backwards from the right side to the left." }
+:::
 :::
 
 ::: notes
-TO DO I copy/pasted Ed's image, please can you write out all the text that appears on that diagram? Thanks! ))
+The core five steps of the development cycle fit nicely into what is known as the waterfall method. The waterfall method describes the process as being linear, with each stage feeding into the next until you have finished/completed.
+
+The first formal description of the waterfall model is often cited as a 1970 in an article by Winston Royce. The method was adapted from the construction and manufacturing industries where changing plans later down the line, particularly on highly physical and structured, labour-intensive projects can be practically impossible or dangerously expensive. Therefore, to ensure everything goes to plan, significant effort is spent up-front and throughout in collecting thorough documentation and evidence of satisfactory completion as you proceed through each stage.
+
+Typically in the waterfall method the team should only move onto the next phase if the preceding phase is reviewed and verified. So, only when you have determined that the plan is feasible and will satisfy customer/internal/stakeholder requirements, will you then proceed to design in full, ensuring the "why" answered by the plan now has a suitable and feasible "how" answered by the design.
+
+When things go wrong or change, the waterfall approach is to either step back to the previous stage, or, under the "V" variation, cut back across to the corresponding point before implementation, so testing jumps back to design, and delivery jumps back to planning, under the typical five stage model (or sometimes a seven stage model, as shown). The rationale is that an issue with implementation is not the fault of the implementation, you were trusted to do your job, but the fault of an insufficient design. Similarly, failing in testing is the fault of either mistakes in implementation, or a mismatch between the testing and the expectations of the designs. Rather than waste time trying to square a circle, step back to figure out how to actually resolve the underlying problem, not the symptom it emerged as.
 :::
 
-## Advantages
+## Agile
 
-- Simplicity: Easy to understand, plan, and manage due to its rigid structure.
+::: columns
+::: column
+- Open to change
+- Adaptable
+- Fast
+- Customer feedback integration
+- Continuous improvement
 
-- Upfront Planning: Costs, timelines, and resources can be accurately estimated early on.
-
-- Clear Milestones: Progress is easily measurable as each phase has a defined start and end.
-
-- Strong Documentation: Creates a clear project record and knowledge base for future reference.
-
-## Disadvantages
-
-- Inflexible: Highly resistant to change—if requirements change mid-project, it requires extensive, costly rework of previous phases.
-
-- Late Feedback: The customer only sees a working product and provides final feedback after the entire build is complete.
-
-- High Risk: Major errors (e.g., misunderstanding requirements) are often discovered late in the testing phase, making them expensive to fix.
-
-- Long Delivery: No working product is delivered until the very end.
-
-## Agile Methodology
-
-::: cell-output-display
-![](./assets/agile.png){fig-align="center"
-fig-alt="Diagram representing agile methodology" width="40%"}
+:::
+::: column
+![](./assets/agile.png){ fig.alt="A circular agile workflow diagram starting with 'Planning', enclosed in an orange box located on the left, proceeding into an arrow labelled 'Requirements' and then one for 'Analysis & Design', before connecting to 'Implementation' in a light green box situated on the right, which then loops under back to the start via 'Testing' and then 'Evaluation'. An additional arrow for 'Initial Planning' feeds into 'Planning' to begin the cycle, and one labelled 'Deployment' exits the cycle after 'Implementation'." }
+:::
 :::
 
 ::: notes
-TO DO as above, image description, please, and thank you.
+Key concerns with the waterfall approach is that you are unable to exploit parallelism (as much), and are not providing an incremental delivery (since waterfall is "done when it's done"). In this space, the "agile" method emerged as an approach that emphasised short, closed development loops, cycling through these same key development stages until complete. This was coined under the "Agile Manifesto" in 2001, though just like waterfall there are early citations of this approach dating to the 1970s, and anecdotal evidence for both being done in the 1950s.
+
+Rather than return to the previous step, or jumping back to a fixed point, the "agile" approach is generally to continue through to the next cycle, and start over again (but hopefully a little wiser). Of course, as with "waterfall", there are actually many, many variations that are called "agile", but they generally share this cyclic structure.
+
+The original manifesto proposed the agile approach to software development as being about flexible and adaptable project management in the face of to changing circumstances (in particular, changing customer requirements and upcoming deadlines). This views software development as an iterative process, but one where the goal of each iteration is to produce a working product (or, more typically, working "parts" of a working product that coalesce into, eventually, an "MVP" that represents a working product, before eventually iterating more until completion).
+
+Therefore, the focus in agile is on making small, incremental changes, which therefore means when problems arise or circumstances change, it is not too costly to abandon work and/or start iterating on the product (or feature) again.
 :::
-
-## The Agile Manifesto
-
-- Individuals and interactions over processes and tools
-- Working software over comprehensive documentation
-- Customer collaboration over contract negotiation
-- Responding to change over following a plan
-
-## SCRUM
-
-- Teams prioritise and break down projects into goals
-- Work in time-boxed, iterative cycles called sprints
-- Size of goals are estimated in "points", using Fibbonacci numbers
-- Teams estimate how many "points" they can complete in one sprint, aiming for no rollover.
-- Teams of 7 plus or minus two
-- Daily "stand-up" meetings, sprint planning, review and retrospectives.
-- Teams are self managing and have all the skills to do the job, scrum master's job is not to manage but remove barriers. 
-
-## Advantages
-
-- High Adaptability: Teams can quickly and easily respond to changing requirements, market conditions, or customer feedback, even late in development.
-- Reduced Risk: Frequent delivery of working increments allows defects and problems to be detected and fixed early, preventing minor issues from escalating.
-
-- Increased Team Morale: Self-organizing teams have greater autonomy and ownership, leading to higher engagement and productivity.
-
-## Disadvantages
-
-- Lack of Predictability: The flexible scope and short-term planning make it difficult to accurately predict the final cost, schedule, and complete feature set at the start.
-
-- Risk of Scope Creep: The emphasis on accepting change can, without strong product ownership, lead to uncontrolled additions of features, which balloon the project's scope.
-
-- High Dependency on Customer: Success relies heavily on the Product Owner or client being available and committed to providing timely, clear feedback throughout every iteration.
 
 ## Not a Panacea
 
@@ -346,7 +321,6 @@ Did I normalise this correctly? Ed?
 :::
 
 ---
-
 
 ```{mermaid}
 ---
