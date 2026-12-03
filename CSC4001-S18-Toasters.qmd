@@ -365,7 +365,7 @@ erDiagram
 ```{mermaid}
 ---
 config:
-  layout: elk.rectpacking % this compresses the diagram so it fits neatly on screen
+  layout: elk.rectpacking
 ---
 erDiagram
   USER }|--o| USER_PROMPT : ""
@@ -419,9 +419,9 @@ End Hollie's working in healthcare IT side rant. for more database horror storie
 
 ## Here endeth the databases side rant
 
-::: notes
-Because Ed literally has a whole module about it. You're gonna love it, especially the normalisation. ;)
-:::
+## Until Semester 2...
+
+Because Ed literally has a whole module about it. You're gonna love it, especially the normalisation!
 
 ## Sequence diagram
 
