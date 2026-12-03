@@ -222,6 +222,17 @@ fig-alt="Picture of the braille angry face" width="40%"}
 
 > You know it's a good idea, they already did something a bit similar: [Pancake Bot](https://pancakebot.com/)
 
+
+## Task (5 minutes)
+
+In your teams, come up with some functional and non functional requirements for an AI toilet.
+
+::: cell-output-display
+![](./assets/AiToilet.png){fig-align="center"
+fig-alt="Ai slop loo" width="40%"}
+:::
+
+
 # Software development methodologies
 
 ## Waterfall methodology
