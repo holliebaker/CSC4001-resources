@@ -1,0 +1,80 @@
+---
+title: "Von Neumann Bottleneck"
+author: "CSC4001: Computer Systems and Architecture"
+date: ""
+format:
+  revealjs:
+    theme: simple
+    css: ./style.css
+---
+
+## Remember this guy?
+
+![March 15, 1955 – February 8, 1957](./assets/vonneumann.gif){ fig.alt="Photograph of John Von Neumann" }
+
+:::notes
+Task: find out three things von neumann did. no repeats.
+:::
+
+## John Von Neumann {.smaller}
+
+- Mathematician, PhD thesis demonstrating two ways to avoid Russell's Paradox
+- Constructed an analogy to Banach-Tarski, but with discs.
+- Simultaneously and independently proved Godel's second incompleteness theorem
+- Model of quantum mechanics, e.g., Heizenberg uncertainty translates to non-commutativity, work related to Bell's theorem
+- Fluid dynamics during world war II
+- A founder of game theory, minimax theorem, in a two-player zero sum game there is a pair of strategies that ensure each player minimises their maximum losses
+- Mathematical economics: special case of linear programming to model an expanding economy
+- Consulted on the ENIAC project
+- Invented mergesort
+- Manhatten project
+
+:::notes
+banach-tarski: cut a slit in a sphere and turn it into two spheres
+godel: part 1: there are statements in a mathematical system that can neither be proved nor disproved, part 2: such a system cannot prove that the system itself is correct. (maths is all broken)
+linear programming: find the maximum profit / minimum cost with linear constraints
+quantum physics and Bell's theorem: ask Brad
+:::
+
+# He also proposed this thing...
+
+## The Von Neumann Architecture
+
+![](./assets/02-vna.svg){fig-align="center"
+fig-alt="diagram of Von Neumann architecture showing five components"
+width="55%"}
+
+::: notes
+components: control unit, arithmetic logic unit, input and output.
+In the Harvard architecture, data and instructions are stored in the
+**same** memory. A single memory bus can be a bottleneck, and concerns
+were raised about security (e.g., a program can write to any location in
+memory, including modifying the instructions. Simpler and more flexible.
+This is the architecture found in most desktop computers today.
+:::
+
+# Benefits and drawbacks?
+
+# Key features
+
+- Instructions and data are stored in the same memory.
+
+- Simple, cost-effective and widely used.
+
+- Single bus to transfer all data.
+
+## Drawbacks
+
+- Single bus can cause a bottleneck.
+
+- Sequential architecture Can limit speed of processing. : CPU can perform only one instruction at a time.
+
+## The Von Neumann Bottleneck
+
+- CPU needs to fetch instructions and data from memory, using the shared bus
+
+- Each trip adds latency, CPU sitting idle waiting for bytes from memory. CPUs are speeding up faster than memory.
+
+## Your challenge
+
+> Propose a solution to the Von Neumann bottleneck.
