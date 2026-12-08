@@ -554,7 +554,7 @@ Next, we will look at **memory management**.
 
 ## Paging Strategies
 
-WHich strategy is the best?
+Which strategy is the best?
 
 - **Random**: throw out pages at random
 - **Random**: first page loaded is first thrown out
