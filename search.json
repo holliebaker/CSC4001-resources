@@ -1890,6 +1890,90 @@
     "text": "Next time\nScheduling"
   },
   {
+    "objectID": "CSC4001-S23-VNB.html#paging",
+    "href": "CSC4001-S23-VNB.html#paging",
+    "title": "Von Neumann Bottleneck",
+    "section": "Paging",
+    "text": "Paging\n\nWhen have too much stuff to fit in memory, swap to disk\nMemory divided into fixed size blocks called pages, 512 to 8192 bytes, 4096 common.\nOS make mapping: (virtual) Page -&gt; (physical) Frame\nHave special hardware do mapping, do fast, do transparently. Call it MMU."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#paging-1",
+    "href": "CSC4001-S23-VNB.html#paging-1",
+    "title": "Von Neumann Bottleneck",
+    "section": "Paging",
+    "text": "Paging\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nYes\n\n\n\n\n\n\n\nNo\n\n\n\n\n\n\n\n\n\n\n\nYes\n\n\n\n\n\n\n\nNo\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOS look in page table\n\n\n\n\n\n\n\nHit?\n\n\n\n\n\n\n\nOS happy, go fetch bytes\n\n\n\n\n\n\n\nI can haz memory pls?\n\n\n\n\n\n\n\nOS response\n\n\n\n\n\n\n\nAllocate page\n\n\n\n\n\n\n\nSIGSEGV\n\n\n\n\n\n\n\nOS angry, OS kill\n\n\n\n\n\n\n\nSuccess"
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#paging-strategies",
+    "href": "CSC4001-S23-VNB.html#paging-strategies",
+    "title": "Von Neumann Bottleneck",
+    "section": "Paging Strategies",
+    "text": "Paging Strategies\nWhich strategy is the best?\n\nRandom: throw out pages at random\nRandom: first page loaded is first thrown out\nLeast recently used: throw out the page accessed the longest time ago.\nLeast frequently used: keep a count of accesses, the page with fewest accesses is thrown out.\n\nConsider: what is meant by best? Why did you pick that strategy?"
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#paging-strategies-1",
+    "href": "CSC4001-S23-VNB.html#paging-strategies-1",
+    "title": "Von Neumann Bottleneck",
+    "section": "Paging strategies",
+    "text": "Paging strategies\n\nRandom:\nSimple, surprisingly effective."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#paging-strategies-2",
+    "href": "CSC4001-S23-VNB.html#paging-strategies-2",
+    "title": "Von Neumann Bottleneck",
+    "section": "Paging strategies",
+    "text": "Paging strategies\n\nFIFO:\nPoor, since pages which have been around for a long time tend to be needed."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#paging-strategies-3",
+    "href": "CSC4001-S23-VNB.html#paging-strategies-3",
+    "title": "Von Neumann Bottleneck",
+    "section": "Paging strategies",
+    "text": "Paging strategies\n\nLeast Recently used\nWorks well, but needs hardware support."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#paging-strategies-4",
+    "href": "CSC4001-S23-VNB.html#paging-strategies-4",
+    "title": "Von Neumann Bottleneck",
+    "section": "Paging strategies",
+    "text": "Paging strategies\n\nLeast frequently used\nPoor because newly loaded pages tend to get thrown out immediately.\n\n\n\nthe most efficient option is least recently used.\nTLB and page table now needs an extra storage space to track last access time.\n“pages which have been around the longest tend to be most used” - most programs tend to declare some variables and use them throughout. A program which creates lots of variables and accesses memory all over the place can cause lots of TLB misses and run more slowly than a conventionally written program."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#lazy-allocation-and-contiguous-blocks",
+    "href": "CSC4001-S23-VNB.html#lazy-allocation-and-contiguous-blocks",
+    "title": "Von Neumann Bottleneck",
+    "section": "Lazy allocation and contiguous blocks",
+    "text": "Lazy allocation and contiguous blocks\n\nEach time a process requests a new page,\nthe OS simply takes the next available in memory.\nVirtual mapping takes care of creating a contiguous block.\nPages are only allocated when needed – lazy allocation,\nonly memory used is allocated, solves the problem of over-allocation.\nUnlike with overlays, which were completely manual,\npaging has abstracted all the complexity away from the programmer.\nProgrammers should still be aware of how things work,\nand write programs accordingly (e.g., to avoid swapping)."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#context-switching",
+    "href": "CSC4001-S23-VNB.html#context-switching",
+    "title": "Von Neumann Bottleneck",
+    "section": "Context-switching",
+    "text": "Context-switching\n\nEach process has its own page table.\nWhen a context-switch happens, the TLB should be cleared.\nMost of the cost in context-switching comes from repopulating the TLB.\nMore sophisticated TLB also store the process ID,\nlookup is based on virtual address and process ID, no longer needs clearing."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#shared-memory",
+    "href": "CSC4001-S23-VNB.html#shared-memory",
+    "title": "Von Neumann Bottleneck",
+    "section": "Shared memory",
+    "text": "Shared memory\n\nShared memory can easily be set up:\nsimply map virtual addresses for multiple processes to the same physical locations.\nCode can be shared, too – shared libraries.\nE.g., the printf function is likely used by lots of processes.\n\nEach process maps to the same printf instructions.\nReduces overall memory use,\nalso reduces TLB misses as it is often looked up."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#shared-memory-1",
+    "href": "CSC4001-S23-VNB.html#shared-memory-1",
+    "title": "Von Neumann Bottleneck",
+    "section": "Shared memory",
+    "text": "Shared memory\n\nCopy-on-write: if several processes share data, but few of them modify it.\n\nMap to the shared data,\nIf modified, write back to a new location in memory, reserved for that process.\nEfficient, but adds complexity.\n\n\n\n\na clever copy-on-write trick: zeros\nmany programs request a large chunk of fresh memory, initialised with zeros (can be done using the calloc function).\nThus, the OS keeps a large chuck of memory full of zeros ready for this purpose.\nrather than setting aside all the memory at once, the process is simply given a reference to this huge pool of zeros.\ndue to copy-on-write, if the program modifies any of the memory, they are allocated their own copy, but only of the parts it has changed.\nthis can be really efficient, e.g., when working with sparse matrices (2d arrays in which most of the values are zero)."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#spooling",
+    "href": "CSC4001-S23-VNB.html#spooling",
+    "title": "Von Neumann Bottleneck",
+    "section": "Spooling",
+    "text": "Spooling\n\nSpooling: early computers would write data to memory, and the OS would schedule printing later.\nVirtual memory can be mapped to anything:\nfiles, I/O devices, e.g., sound cards.\nProcess accesses the devices by “writing to memory”,\nOS can handle this in the most efficient way.\n\n\n\nnote: this is more convenience for the programmer as they don’t have to worry about hardware or technicalities of writing to different devices or files, they only need to know how to access memory."
+  },
+  {
     "objectID": "CSC4001-S23-VNB.html#remember-this-guy",
     "href": "CSC4001-S23-VNB.html#remember-this-guy",
     "title": "Von Neumann Bottleneck",
@@ -1929,7 +2013,35 @@
     "href": "CSC4001-S23-VNB.html#your-challenge",
     "title": "Von Neumann Bottleneck",
     "section": "Your challenge",
-    "text": "Your challenge\n\nPropose a solution to the Von Neumann bottleneck."
+    "text": "Your challenge\n\nPropose a solution to the Von Neumann bottleneck.\n\nYou may want to consider, among other things:\n\nAlternative architectures\nCache\nProcessing in memory\n\nWhy good? Why bad? Why are we still using Von Neumann?"
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#memory-discrepancy",
+    "href": "CSC4001-S23-VNB.html#memory-discrepancy",
+    "title": "Von Neumann Bottleneck",
+    "section": "Memory discrepancy",
+    "text": "Memory discrepancy\n\nThe CPU runs at 1000s of MHz (GHz),\nMemory may run at a few 100s of MHz,\nAccessing memory is orders of magnitude slower than the CPU can run.\nThe time taken to access memory is also very long (latency).\nWe could add many parallel channels connecting the CPU and memory,\nthis allows more throughput, but doesn’t fix the latency."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#registers-and-cache",
+    "href": "CSC4001-S23-VNB.html#registers-and-cache",
+    "title": "Von Neumann Bottleneck",
+    "section": "Registers and cache",
+    "text": "Registers and cache\n\nRegisters are small chunks of memory on the CPU itself,\ntypically used to store intermediate values.\nA cache is a small, fast chunk of memory which sits between the CPU and main memory,\nused to store frequently used values.\nAccess to memory goes through the cache:\n\nif the data is in the cache, it is returned very quickly,\notherwise, it is fetched from memory,\ndone automatically, transparent from the OS."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#memory-hierarchy",
+    "href": "CSC4001-S23-VNB.html#memory-hierarchy",
+    "title": "Von Neumann Bottleneck",
+    "section": "Memory hierarchy",
+    "text": "Memory hierarchy\n\nSince faster memory is more expensive, we often have multiple levels of cache,\neach level, further from the CPU, is larger and slower."
+  },
+  {
+    "objectID": "CSC4001-S23-VNB.html#recap",
+    "href": "CSC4001-S23-VNB.html#recap",
+    "title": "Von Neumann Bottleneck",
+    "section": "Recap",
+    "text": "Recap\n\nComputer architecture broken down into 5 components: ALU, Control Unit, Memory, Input and Output.\nVNA has shared memory for instructions and data\nHarvard has separate memory for instructions and data."
   },
   {
     "objectID": "CSC4001-S01-Logic.html#learning-outcomes",
@@ -4855,7 +4967,7 @@
     "href": "CSC4001-S19-Memory.html#paging-strategies-1",
     "title": "Memory",
     "section": "Paging Strategies",
-    "text": "Paging Strategies\nWHich strategy is the best?\n\nRandom: throw out pages at random\nRandom: first page loaded is first thrown out\nLeast recently used: throw out the page accessed the longest time ago.\nLeast frequently used: keep a count of accesses, the page with fewest accesses is thrown out.\n\nConsider: what is meant by best? Why did you pick that strategy?"
+    "text": "Paging Strategies\nWhich strategy is the best?\n\nRandom: throw out pages at random\nRandom: first page loaded is first thrown out\nLeast recently used: throw out the page accessed the longest time ago.\nLeast frequently used: keep a count of accesses, the page with fewest accesses is thrown out.\n\nConsider: what is meant by best? Why did you pick that strategy?"
   },
   {
     "objectID": "CSC4001-S19-Memory.html#paging-strategies-2",
