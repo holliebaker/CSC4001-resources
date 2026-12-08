@@ -1,12 +1,163 @@
 ---
 title: "Von Neumann Bottleneck"
-author: "CSC4001: Computer Systems and Architecture"
+author: "Lecture by Brad css by Peter"
 date: ""
 format:
   revealjs:
     theme: simple
-    css: ./style.css
+    css: ./peterlouis.css
+    mermaid-format: svg
+    transition: convex
+    slide-number: true
+    progress: true
+    navigation-mode: linear
+    controls: false
+    width: 1600
+    height: 900
+    margin: 0.08
 ---
+
+## Paging
+
+- When have too much stuff to fit in memory, swap to disk
+- Memory divided into fixed size blocks called pages, `512` to `8192` bytes, `4096` common.
+- OS make mapping: `(virtual) Page -> (physical) Frame`
+- Have special hardware do mapping, do fast, do transparently. Call it MMU.
+
+## Paging
+
+```{mermaid}
+flowchart TD
+  A[OS look in page table] --> B{Hit?}
+  B -- Yes --> C[OS happy, go fetch bytes]
+  B -- No --> D[I can haz memory pls?]
+  D --> E{OS response}
+  E -- Yes --> F[Allocate page]
+  E -- No --> G[SIGSEGV]
+  G --> H([OS angry, OS kill])
+  F --> I([Success])
+  C --> I
+```
+
+## Paging Strategies
+
+Which strategy is the best?
+
+- **Random**: throw out pages at random
+- **Random**: first page loaded is first thrown out
+- **Least recently used**: throw out the page accessed the longest time ago.
+- **Least frequently used**: keep a count of accesses, the page with fewest accesses is thrown out.
+
+Consider: what is meant by *best*? Why did you pick that strategy?
+
+## Paging strategies
+
+  - **Random**:
+
+    Simple, surprisingly effective.
+
+## Paging strategies
+
+  - **FIFO**:
+  
+    Poor, since pages which have been around for a long time tend to be needed.
+
+## Paging strategies
+
+  - **Least Recently used**
+
+    Works well, but needs hardware support.
+
+## Paging strategies
+
+- **Least frequently used**
+
+    Poor because newly loaded pages tend to get thrown out immediately.
+
+::: notes
+- the most efficient option is least recently used.
+- TLB and page table now needs an extra storage space to track last access time.
+- "pages which have been around the longest tend to be most used" - most programs tend to declare some variables and use them throughout. A program which creates lots of variables and accesses memory all over the place can cause lots of TLB misses and run more slowly than a conventionally written program.
+:::
+
+## Lazy allocation and contiguous blocks
+
+- Each time a process requests a new page,
+
+  the OS simply takes the **next available in memory**.
+
+- Virtual mapping takes care of creating a **contiguous block**.
+
+- Pages are only allocated when needed -- **lazy allocation**,
+
+  only memory used is allocated, solves the problem of over-allocation.
+
+- Unlike with **overlays**, which were completely manual,
+
+  paging has abstracted all the complexity away from the programmer.
+
+- Programmers should still be aware of how things work,
+
+  and write programs accordingly (e.g., to avoid swapping).
+
+## Context-switching
+
+- Each process has its own page table.
+
+- When a context-switch happens, the TLB should be cleared.
+
+- Most of the cost in context-switching comes from repopulating the TLB.
+
+- More sophisticated TLB also store the process ID,
+
+  lookup is based on virtual address and process ID, no longer needs clearing.
+
+## Shared memory
+
+- Shared memory can easily be set up:
+
+  simply map virtual addresses for multiple processes to the **same physical locations**.
+
+- Code can be shared, too -- **shared libraries**.
+
+  E.g., the `printf` function is likely used by lots of processes.
+
+  - Each process maps to **the same** printf instructions.
+  - Reduces overall memory use,
+  - also reduces TLB misses as it is often looked up.
+
+## Shared memory
+
+- **Copy-on-write**: if several processes share data, but few of them modify it.
+
+  - Map to the shared data,
+  - If modified, write back to a new location in memory, reserved for that process.
+  - Efficient, but adds complexity.
+
+::: notes
+- a clever copy-on-write trick: zeros
+- many programs request a large chunk of fresh memory, initialised with zeros (can be done using the `calloc` function).
+- Thus, the OS keeps a large chuck of memory full of zeros ready for this purpose.
+- rather than setting aside all the memory at once, the process is simply given a reference to this huge pool of zeros.
+- due to copy-on-write, if the program modifies any of the memory, they are allocated their own copy, but only of the parts it has changed.
+- this can be really efficient, e.g., when working with sparse matrices (2d arrays in which most of the values are zero).
+:::
+
+## Spooling
+
+- **Spooling**: early computers would write data to memory, and the OS would schedule printing later.
+
+- Virtual memory can be mapped to anything:
+
+  files, I/O devices, e.g., sound cards.
+
+- Process accesses the devices by "writing to memory",
+
+  OS can handle this in the most efficient way.
+
+::: notes
+- note: this is more convenience for the programmer as they don't have to worry about hardware or technicalities of writing to different devices or files, they only need to know how to access memory.
+:::
 
 ## Remember this guy?
 
@@ -78,3 +229,62 @@ This is the architecture found in most desktop computers today.
 ## Your challenge
 
 > Propose a solution to the Von Neumann bottleneck.
+
+You may want to consider, among other things:
+
+- Alternative architectures
+- Cache
+- Processing in memory
+
+Why good? Why bad? Why are we still using Von Neumann?
+
+# Memory discrepency
+
+## Memory discrepancy
+
+- The CPU runs at 1000s of MHz (GHz),
+
+- Memory may run at a few 100s of MHz,
+
+- Accessing memory is orders of magnitude slower than the CPU can run.
+
+- The time taken to access memory is also very long (latency).
+
+- We could add **many parallel channels** connecting the CPU and memory,
+
+  this allows more throughput, but doesn't fix the latency.
+
+## Registers and cache
+
+- Registers are small chunks of memory on the CPU itself,
+
+  typically used to store intermediate values.
+
+- A **cache** is a small, fast chunk of memory which sits between the CPU and main memory,
+
+  used to store frequently used values.
+
+- Access to memory **goes through the cache**:
+
+  - if the data is in the cache, it is returned very quickly,
+  - otherwise, it is fetched from memory,
+  - done automatically, transparent from the OS.
+
+## Memory hierarchy
+
+- Since faster memory is more expensive, we often have multiple **levels** of cache,
+
+  each level, further from the CPU, is larger and slower.
+
+:::: {.cell layout-align="center"}
+::: cell-output-display
+![](./assets/04-hierarchy.webp){fig-align="center" fig-alt="memory hierarchy diagram: registers, cache, memory, disk; speed decreases, size increases" width="60%"}
+:::
+::::
+
+## Recap
+
+- Computer architecture broken down into 5 components: ALU, Control Unit, Memory, Input and Output.
+- VNA has shared memory for instructions and data
+- Harvard has separate memory for instructions and data.
+
