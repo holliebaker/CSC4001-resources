@@ -1,0 +1,270 @@
+
+html,
+body,
+.reveal {
+    min-height: 100%;
+    background: #080304 !important;
+    font-family: "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.reveal {
+    color: #ffffff;
+    background-image:
+        radial-gradient(ellipse at 50% 45%, #30090d 0%, #180508 42%, #080304 100%) !important;
+}
+
+.reveal .slides {
+    background: transparent;
+}
+
+.reveal::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, #ff7777, transparent),
+        radial-gradient(2px 2px at 100px 80px, #b91c1c, transparent),
+        radial-gradient(1px 1px at 180px 150px, #ffffff, transparent),
+        radial-gradient(2px 2px at 250px 40px, #ef4444, transparent),
+        radial-gradient(1px 1px at 320px 190px, #ffaaaa, transparent),
+        radial-gradient(2px 2px at 400px 100px, #991b1b, transparent),
+        radial-gradient(1px 1px at 500px 220px, #ffffff, transparent);
+    background-size: 550px 300px;
+    animation: starsmove 100s linear infinite;
+    opacity: 0.4;
+}
+
+@keyframes starsmove {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 550px 300px;
+    }
+}
+
+.reveal .slides section {
+    background: transparent;
+    color: #ffffff;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+    color: #ffffff;
+    font-weight: 800;
+    text-transform: none;
+    letter-spacing: -0.03em;
+}
+
+.reveal h1 {
+    font-size: 2.5em;
+    color: #fff0ed;
+    text-shadow:
+        0 0 12px rgba(239, 68, 68, 0.35),
+        0 0 35px rgba(185, 28, 28, 0.25);
+}
+
+.reveal h2 {
+    font-size: 1.7em;
+    color: #ffaaa3;
+    margin-bottom: 0.6em;
+    text-shadow: 0 0 15px rgba(220, 38, 38, 0.15);
+}
+
+.reveal h3 {
+    color: #ff8179;
+}
+
+.reveal p,
+.reveal li {
+    color: #f0e4e4;
+    line-height: 1.5;
+}
+
+.reveal strong {
+    color: #ff8a80;
+    font-weight: 700;
+}
+
+.reveal a {
+    color: #ff8a80;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+
+.reveal a:hover {
+    color: #ffc0b8;
+    text-shadow: 0 0 10px rgba(255, 100, 100, 0.4);
+}
+
+.reveal img {
+    border: 1px solid rgba(255, 90, 90, 0.2);
+    background: transparent;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+}
+
+.reveal pre {
+    background: #16080a;
+    border: 1px solid #632127;
+    border-left: 4px solid #dc2626;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    padding: 15px;
+}
+
+.reveal code {
+    color: #ffaaa3;
+    font-family: "Fira Code", monospace;
+}
+
+.reveal pre code {
+    color: #f0e4e4;
+}
+
+.reveal table {
+    border-collapse: collapse;
+    border: none;
+    font-size: 0.75em;
+}
+
+.reveal th {
+    background: #4a1118;
+    color: #ffffff;
+    padding: 12px;
+    border-bottom: 2px solid #ef4444;
+}
+
+.reveal td {
+    background: rgba(35, 9, 13, 0.85);
+    color: #f0e4e4;
+    padding: 10px;
+    border-bottom: 1px solid #542127;
+}
+
+.reveal blockquote {
+    background: rgba(100, 15, 25, 0.25);
+    border-left: 5px solid #ef4444;
+    border-radius: 0 8px 8px 0;
+    padding: 20px;
+    color: #f0e4e4;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.reveal .controls {
+    color: #ff7777;
+}
+
+.reveal .controls button:hover {
+    color: #ffc0b8;
+}
+
+.reveal .progress {
+    color: #ef4444;
+    height: 4px;
+}
+
+.reveal .progress span {
+    background: #ef4444;
+}
+
+.reveal .slide-number {
+    background: rgba(35, 5, 10, 0.9);
+    color: #ffd5d0;
+    border: 1px solid #632127;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 0.7em;
+}
+
+.reveal .fragment {
+    transition: all 0.5s ease;
+}
+
+.reveal .fragment.visible {
+    opacity: 1;
+}
+
+.reveal :focus-visible {
+    outline: 3px solid #ffaaa3;
+    outline-offset: 5px;
+}
+
+.reveal ::selection {
+    background: #ef4444;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .reveal h1 {
+        font-size: 1.8em;
+    }
+
+    .reveal h2 {
+        font-size: 1.4em;
+    }
+
+    .reveal p,
+    .reveal li {
+        font-size: 0.85em;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal::before {
+        animation: none;
+    }
+
+    .reveal .fragment {
+        transition: none;
+    }
+}
+
+.diagram-scroll {
+    width: 100%;
+    height: 78vh;
+    overflow: auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    background: rgba(60, 10, 15, 0.35);
+    border: 1px solid #632127;
+}
+
+.diagram-scroll .mermaid {
+    width: max-content !important;
+    min-width: 1800px !important;
+    max-width: none !important;
+    margin: 0 !important;
+}
+
+.diagram-scroll .mermaid svg {
+    width: 1800px !important;
+    max-width: none !important;
+    height: auto !important;
+}
+
+.diagram-scroll::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+.diagram-scroll::-webkit-scrollbar-thumb {
+    background: #a52a35;
+    border-radius: 10px;
+}
+
+.diagram-scroll::-webkit-scrollbar-thumb:hover {
+    background: #ef4444;
+}
+
+.diagram-scroll::-webkit-scrollbar-track {
+    background: #18080a;
+}

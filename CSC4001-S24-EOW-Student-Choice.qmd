@@ -1,0 +1,19 @@
+---
+title: "What if all computers vanished right now? & Student Choice"
+author: ""
+date: ""
+format:
+  revealjs:
+    theme: simple
+    css: ./peterlouis2.css
+    mermaid-format: svg
+    transition: convex
+    slide-number: true
+    progress: true
+    navigation-mode: linear
+    controls: false
+    width: 1600
+    height: 900
+    margin: 0.08
+    chalkboard: true
+---
