@@ -4725,6 +4725,55 @@
     "text": "Part 2: LLM analysis\n\nUse an LLM to generate a response to the above prompt.\nAnalyse the LLM’s response: validate the claims it has made, with reference to a range of academic sources.\nConclude whether you are able to accept or reject its claims.\n800 words approx\n\n\nComment on the accuracy and relevance of its response, checking its claims against academic sources. Has the LLM committed any falacies, made any assumptions or generated its answer based on any biases? Has the LLM’s response made you reconsider your own answer?"
   },
   {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#emergency-broadcast---day-0",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#emergency-broadcast---day-0",
+    "title": "What if all computers vanished right now? & Student Choice",
+    "section": "EMERGENCY BROADCAST - DAY 0",
+    "text": "EMERGENCY BROADCAST - DAY 0\nGLOBAL EMERGENCY BROADCAST\n11:32:01 — UNKNOWN EVENT\nSomething has arrived. Humanity has lost control.\n\nALL COMPUTERS SEIZED…\nNO INTERNET…\nCOMMUNICATIONS DOWN…\nINFRASTRUCTURE FAILING…"
+  },
+  {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#total-blackout---hour-4",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#total-blackout---hour-4",
+    "title": "What if all computers vanished right now? & Student Choice",
+    "section": "TOTAL BLACKOUT - HOUR 4",
+    "text": "TOTAL BLACKOUT - HOUR 4\nThe first four hours.\n\nPOWER GRID COLLAPSES\nCITIES GO DARK\nTRANSPORT GRINDS TO A HALT\nESSENTIAL SERVICES FAIL\n\nYour phone is now a £1500 paperweight\nYour gaming PC is now a doorstop\nThe braille embosser is still out of paper"
+  },
+  {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#what-have-we-lost",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#what-have-we-lost",
+    "title": "What if all computers vanished right now? & Student Choice",
+    "section": "WHAT HAVE WE LOST?",
+    "text": "WHAT HAVE WE LOST?\nPretty much everything that processes digital info.\n\nComputers and smartphones\nServers and data centres\nRouters and networks\nEmbedded systems and microcontrollers\nAutomated control systems"
+  },
+  {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#hour-12---continuous-failure",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#hour-12---continuous-failure",
+    "title": "What if all computers vanished right now? & Student Choice",
+    "section": "HOUR 12 - CONTINUOUS FAILURE",
+    "text": "HOUR 12 - CONTINUOUS FAILURE\nBANKING… No ATMs, no digital payments\nTRANSPORT… No signalling\nHEALTHCARE… Medical equipment and records disappear\nFOOD… Distribution systems stop working\nCOMMUNICATIONS.. No mobile networks or internet\nEven your local supermarket can’t open the front doors as the automatic microcontroller stopped working"
+  },
+  {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#no-toast",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#no-toast",
+    "title": "What if all computers vanished right now? & Student Choice",
+    "section": "NO TOAST",
+    "text": "NO TOAST\nLet’s go back to smart toasters… A smart toaster relies on multiple components working together.\nHow does it work?\n\nInput - User selects toast settings\nCPU - Processes the instructions\nRAM - Stores temporary settings\nSensors - Monitor temperature\nNetwork - Enables remote control and updates\nOutput - Heating elements toast the bread\n\nWithout these systems even the toaster (that you definitely went out and bought after the shameless smart toaster plug lecture after seeing how useful it is) is toast"
+  },
+  {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#day-1---the-last-engineers",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#day-1---the-last-engineers",
+    "title": "What if all computers vanished right now? & Student Choice",
+    "section": "DAY 1 - THE LAST ENGINEERS",
+    "text": "DAY 1 - THE LAST ENGINEERS\nHUMANITY NEEDS YOU\nYou are among the last surviving systems engineers. You’ve found Hollie’s zip lock bag of random components that somehow survived the purge.\nYour mission:\nBuild a basic computer system that will help humanity survive.\nSALVAGED COMPONENTS:\n\n\n\nComponent\nQuantity\n\n\n\n\nRaspberry Pi\n2\n\n\nRAM\n2 GB x2\n\n\nSD card\n1\n\n\nLenovo ThinkPad X220\n1\n\n\nUSB stick\n1\n\n\nSolar panel\n1\n\n\nBattery\n1\n\n\nLCD display\n1\n\n\nTemperature sensor\n2\n\n\nRadio transmitter\n2\n\n\nWires\nSome"
+  },
+  {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#task-10-minutes",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#task-10-minutes",
+    "title": "What if all computers vanished right now? & Student Choice",
+    "section": "TASK: 10 MINUTES",
+    "text": "TASK: 10 MINUTES\n\n\nChoose a quest\n\nWater supply\nEmergency communications\nTrack food distribution\nMonitor electricity\n\nSide quests are allowed! You are doing this at Newton Park, so you can also use any of the resources out in the wild\nYour mission\n\nWhat will it do?\nWhich components will you use?\nHow does it work?\n\n\nComponents\n\n\n\nComponent\nQuantity\n\n\n\n\nRaspberry Pi\n2\n\n\nRAM\n2 GB x2\n\n\nSD card\n1\n\n\nLenovo ThinkPad X220\n1\n\n\nUSB stick\n1\n\n\nSolar panel\n1\n\n\nBattery\n1\n\n\nLCD display\n1\n\n\nTemperature sensor\n2\n\n\nRadio transmitter\n2\n\n\nWires\nSome"
+  },
+  {
     "objectID": "CSC4001-S19-Memory.html#discuss-wirths-law",
     "href": "CSC4001-S19-Memory.html#discuss-wirths-law",
     "title": "Memory",
