@@ -17,3 +17,141 @@ format:
     margin: 0.08
     chalkboard: true
 ---
+
+## EMERGENCY BROADCAST - DAY 0
+
+### GLOBAL EMERGENCY BROADCAST
+
+**11:32:01 — UNKNOWN EVENT**
+
+Something has arrived. Humanity has lost control.
+
+- ALL COMPUTERS SEIZED...
+- NO INTERNET...
+- COMMUNICATIONS DOWN...
+- INFRASTRUCTURE FAILING...
+
+## TOTAL BLACKOUT - HOUR 4
+
+### The first four hours.
+
+- POWER GRID COLLAPSES
+- CITIES GO DARK
+- TRANSPORT GRINDS TO A HALT
+- ESSENTIAL SERVICES FAIL
+
+Your phone is now a £1500 paperweight
+
+Your gaming PC is now a doorstop
+
+The braille embosser is still out of paper
+
+## WHAT HAVE WE LOST?
+
+Pretty much everything that processes digital info.
+
+- Computers and smartphones
+- Servers and data centres
+- Routers and networks
+- Embedded systems and microcontrollers
+- Automated control systems
+
+## HOUR 12 - CONTINUOUS FAILURE
+
+BANKING... No ATMs, no digital payments
+
+TRANSPORT... No signalling
+
+HEALTHCARE... Medical equipment and records disappear
+
+FOOD... Distribution systems stop working
+
+COMMUNICATIONS.. No mobile networks or internet
+
+Even your local supermarket can't open the front doors as the automatic microcontroller stopped working
+
+## NO TOAST
+
+Let's go back to smart toasters... A smart toaster relies on multiple components working together.
+
+### How does it work?
+
+1. Input - User selects toast settings
+2. CPU - Processes the instructions
+3. RAM - Stores temporary settings
+4. Sensors - Monitor temperature
+5. Network - Enables remote control and updates
+6. Output - Heating elements toast the bread
+
+Without these systems even the toaster (that you definitely went out and bought after the shameless smart toaster plug lecture after seeing how useful it is) is toast
+
+## DAY 1 - THE LAST ENGINEERS
+
+### HUMANITY NEEDS YOU
+
+You are among the last surviving systems engineers. You've found Hollie's zip lock bag of random components that somehow survived the purge.
+
+**Your mission:**
+
+Build a basic computer system that will help humanity survive.
+
+### SALVAGED COMPONENTS:
+
+| Component | Quantity |
+|---|---:|
+| Raspberry Pi | 2 |
+| RAM | 2 GB x2 |
+| SD card | 1 |
+| Lenovo ThinkPad X220 | 1 |
+| USB stick | 1 |
+| Solar panel | 1 |
+| Battery | 1 |
+| LCD display | 1 |
+| Temperature sensor | 2 |
+| Radio transmitter | 2 |
+| Wires | Some |
+
+## TASK: 10 MINUTES
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+### Choose a quest
+
+- Water supply
+- Emergency communications
+- Track food distribution
+- Monitor electricity
+
+Side quests are allowed! You are doing this at Newton Park, so you can also use any of the resources out in the wild
+
+### Your mission
+
+- What will it do?
+- Which components will you use?
+- How does it work?
+
+:::
+
+::: {.column width="50%"}
+
+### Components
+
+| Component | Quantity |
+|---|---:|
+| Raspberry Pi | 2 |
+| RAM | 2 GB x2 |
+| SD card | 1 |
+| Lenovo ThinkPad X220 | 1 |
+| USB stick | 1 |
+| Solar panel | 1 |
+| Battery | 1 |
+| LCD display | 1 |
+| Temperature sensor | 2 |
+| Radio transmitter | 2 |
+| Wires | Some |
+
+:::
+
+::::
