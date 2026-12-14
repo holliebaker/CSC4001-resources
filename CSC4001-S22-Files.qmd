@@ -20,8 +20,6 @@ format:
 
   and explain some of the implications, e.g., to uniqueness of files, and what happens when a file is deleted.
 
-- State the principles of the **Unix philosophy** and give examples of how Unix-based operating systems embrace them.
-
 33 Recap: operating systems
 
 - Just another **program**.
@@ -491,8 +489,6 @@ source:https://en.wikipedia.org/wiki/Hidden_file_and_hidden_directory
 
   this is why it is best not to pull out a USB drive unless OS says "safe to remove".
 
-## Exercise: the linux command line
-
 # The Unix Philosophy
 
 ## The Unix Philosophy
@@ -571,3 +567,7 @@ Why are there so many filesystems?
   - What does it do differently?
   - Benefits and drawbacks
   - Where is it used
+
+```
+CP/M Filesystem, ext, btrfs, nullfs
+```
