@@ -690,7 +690,7 @@
     "href": "CSC4001-S22-Files.html#objectives",
     "title": "Files and Filesystems",
     "section": "Objectives",
-    "text": "Objectives\n\nState the difference between a file and a filesystem.\nRecognise the actions a filesystem must be able to perform, and the proporties it should have.\nWork with files in a Unix-based operating system: know how to perform the filesystem operations on the command line.\nExplain how the directory structure and Inodes are used in the Traditional unix Filesystem,\nand explain some of the implications, e.g., to uniqueness of files, and what happens when a file is deleted.\nState the principles of the Unix philosophy and give examples of how Unix-based operating systems embrace them.\n\n33 Recap: operating systems\n\nJust another program.\nProvides a programming interface for the computer hardware.\nResponsible for managing (protecting) resources."
+    "text": "Objectives\n\nState the difference between a file and a filesystem.\nRecognise the actions a filesystem must be able to perform, and the proporties it should have.\nWork with files in a Unix-based operating system: know how to perform the filesystem operations on the command line.\nExplain how the directory structure and Inodes are used in the Traditional unix Filesystem,\nand explain some of the implications, e.g., to uniqueness of files, and what happens when a file is deleted.\n\n33 Recap: operating systems\n\nJust another program.\nProvides a programming interface for the computer hardware.\nResponsible for managing (protecting) resources."
   },
   {
     "objectID": "CSC4001-S22-Files.html#recap-resources",
@@ -889,13 +889,6 @@
     "text": "Caching\n\nRemember: main memory is very slow compared to CPU.\nDisks are orders of magnitude slower than main memory.\nThus OS’s cache Inodes, and even data in main memory to increase speed.\nSometimes data is not written to disk immediately,\nthis is why it is best not to pull out a USB drive unless OS says “safe to remove”."
   },
   {
-    "objectID": "CSC4001-S22-Files.html#exercise-the-linux-command-line",
-    "href": "CSC4001-S22-Files.html#exercise-the-linux-command-line",
-    "title": "Files and Filesystems",
-    "section": "Exercise: the linux command line",
-    "text": "Exercise: the linux command line"
-  },
-  {
     "objectID": "CSC4001-S22-Files.html#the-unix-philosophy-1",
     "href": "CSC4001-S22-Files.html#the-unix-philosophy-1",
     "title": "Files and Filesystems",
@@ -935,7 +928,7 @@
     "href": "CSC4001-S22-Files.html#lab-work",
     "title": "Files and Filesystems",
     "section": "Lab Work",
-    "text": "Lab Work\nWhy are there so many filesystems?\n\nChoose a filesystem. modern or ancient, and find research its unique selling point.\n\nWhat does it do differently?\nBenefits and drawbacks\nWhere is it used"
+    "text": "Lab Work\nWhy are there so many filesystems?\n\nChoose a filesystem. modern or ancient, and find research its unique selling point.\n\nWhat does it do differently?\nBenefits and drawbacks\nWhere is it used\n\n\nCP/M Filesystem, ext, btrfs, nullfs"
   },
   {
     "objectID": "index.html",
