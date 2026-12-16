@@ -1,5 +1,5 @@
 ---
-title: "What if all computers vanished right now? & Student Choice"
+title: "Reboot Game & Student Choice"
 author: ""
 date: ""
 format:
@@ -26,7 +26,7 @@ format:
 
 Something has arrived. Humanity has lost control.
 
-- ALL COMPUTERS SEIZED...
+- ALL COMPUTERS STOP WORKING...
 - NO INTERNET...
 - COMMUNICATIONS DOWN...
 - INFRASTRUCTURE FAILING...
@@ -85,73 +85,206 @@ Let's go back to smart toasters... A smart toaster relies on multiple components
 
 Without these systems even the toaster (that you definitely went out and bought after the shameless smart toaster plug lecture after seeing how useful it is) is toast
 
-## DAY 1 - THE LAST ENGINEERS
+## Game: Reboot
 
-### HUMANITY NEEDS YOU
+Credit to Ed Longford for the game structure of which this is loosely based on.
 
-You are among the last surviving systems engineers. You've found Hollie's zip lock bag of random components that somehow survived the purge.
+# {background-color="black" background-image="/assets/Ed-Longford-jumpscare.jpg" alt="Flattering and accurate photo of Ed Longford" background-size="contain"}
+
+## Humanity is rebuilding. Unfortunately, you're in charge.
+
+You've found Hollie's zip lock bag of random components. Against all expectations, some of it actually works.
+
+You have **100 engineering credits** to rebuild your civilisation's technology.
+
+Your decisions have consequences.
+
+## Your civilisation metrics
+
+Your civilisation is measured across five areas.
+
+| Metric | Description |
+|---|---|
+| POWER | Electricity and energy |
+| COMPUTE | Processing capability |
+| NETWORK | Communications |
+| DATA | Storage and information |
+| SECURITY | Protection and reliability |
+
+Every team starts with **10 system points (SP) to allocate across the metrics**.
+
+- If any metric reaches 0, your civilisation collapses.
+
+You will gain and lose points throughout the game.
+
+## ROUND 1
+
+### You have 100 engineering credits (ERC).
+
+| Resource | Cost | Metric |
+|---|---:|---|
+| Raspberry Pi | 15 | +2 Compute |
+| Storage server | 20 | +3 Data |
+| Network switch | 15 | +2 Network |
+| Solar installation | 25 | +3 Power |
+| Backup generator | 20 | +2 Power |
+| Security system | 20 | +2 Security |
+| Radio transmitter | 10 | +2 Network |
+
+Each resource can only be purchased once.
+
+Choose your resources wisely.
+
+Your purchases determine your starting point
+
+## ROUND 2
+
+### Your equipment is ready. Now make it work...
 
 **Your mission:**
+- How will your systems communicate?
+- Where will your data be stored?
+- How will everything receive power?
+- What happens if one component fails?
 
-Build a basic computer system that will help humanity survive.
+Draw a simple architecture diagram. Microsoft paint is acceptable. Side quests are allowed!
 
-### SALVAGED COMPONENTS:
+You have 10 minutes
 
-| Component | Quantity |
-|---|---:|
-| Raspberry Pi | 2 |
-| RAM | 2 GB x2 |
-| SD card | 1 |
-| Lenovo ThinkPad X220 | 1 |
-| USB stick | 1 |
-| Solar panel | 1 |
-| Battery | 1 |
-| LCD display | 1 |
-| Temperature sensor | 2 |
-| Radio transmitter | 2 |
-| Wires | Some |
+### Bonus points - judges will decide
 
-## TASK: 10 MINUTES
+- Working architecture: +1 SP
+- Innovative solution: +1 SP
+- Successful side quest: +1 SP
 
-:::: {.columns}
+## ROUND 3 — DISASTER
 
-::: {.column width="50%"}
+Something has gone wrong.
 
-### Choose a quest
+The die will decide your disaster...
 
-- Water supply
-- Emergency communications
-- Track food distribution
-- Monitor electricity
+- 1 - Power failure
+- 2 - Hardware failure
+- 3 - Network failure
+- 4 - Data failure
+- 5/6 - Security breach
 
-Side quests are allowed! You are doing this at Newton Park, so you can also use any of the resources out in the wild
+## Disaster Rules
+
+| Condition | Consequence |
+|---|---|
+| Affected metric below 4 | -2 points |
+| Affected metric 4 or higher | -3 point |
+
+## ROUND 4
+
+### Humanity is counting on you
+
+Your original infrastructure is no longer reliable.
+
+You may spend any remaining Engineering Credits from Round 1 on repairs.
+
+Choose one option:
+
+1. Emergency recovery (Cost: 10 engineering credits)
+
+2. Preventative investment (Cost: 5 engineering credits)
+
+3. Ignore the problem (Cost: 0 engineering credits)
+
+## Results
+
+1. Emergency recovery (Cost: 10 engineering credits)
+- Restore +2 to the affected metric.
+
+2. Preventative investment (Cost: 5 engineering credits)
+- Restore +1 to the affected metric.
+
+3. Ignore the problem (Cost: 0 engineering credits)
+- Lose another -1 in the affected metric.
+
+## ROUND 5
+
+Good news! Another settlement has contacted you.
+
+They need access to your infrastructure.
+
+You must negotiate with the other engineering teams.
+
+Each team secretly chooses:
+
+COOPERATE or DEFECT
+
+### Cooperation Results
+
+| Your decision | Other team | Your outcome |
+|---|---|---|
+| Cooperate | Cooperate | +1 Network, +2 SP |
+| Cooperate | Defect | -2 Network |
+| Defect | Cooperate | +3 SP |
+| Defect | Defect | -1 Security, +1 SP |
+
+Choose carefully.
+
+## ROUND 6
+
+### You cannot save everything.
+
+Your energy reserves are critically low. Keeping every system operational will cause a complete collapse.
+
+Your team must decide which systems to prioritise.
 
 ### Your mission
 
-- What will it do?
-- Which components will you use?
-- How does it work?
+Choose TWO metrics to protect.
 
+The remaining THREE metrics will each lose **1 point**.
+
+However, you must also choose ONE metric to sacrifice:
+
+- The sacrificed metric loses an additional **2 points**.
+
+## ROUND 7
+
+### Someone has found your weakness
+
+An unknown settlement has contacted you.
+
+They claim to have access to your infrastructure and threaten to destroy your systems unless you meet their demands.
+
+You have three options:
+
+| Decision | Outcome |
+|---|---|
+| Cooperate | -2 SECURITY, +3 POWER |
+| Fight back | -2 COMPUTE, -2 DATA, +3 SECURITY |
+| Cut communications | -2 NETWORK, +1 SECURITY |
+
+## One final complication
+
+Roll a dice:
+
+| Roll | Consequence |
+|---|---|
+| 1 | Your response fails. Lose an additional -2 SECURITY. |
+| 2–3 | Partial success. Lose -1 SECURITY. |
+| 4–5 | Your response works. No additional penalty. |
+| 6 | You outsmarted them. Well done, no banana though. |
+
+## Final scoring
+
+Your final score is calculated using:
+
+Total infrastructure metrics + Engineering Credits (ERC)
+
+**Your final score = METRICS + ERC**
+
+The surviving team with the highest score wins.
+
+## Humanity has survived
+
+::: notes
+TODO: Add something here
 :::
 
-::: {.column width="50%"}
-
-### Components
-
-| Component | Quantity |
-|---|---:|
-| Raspberry Pi | 2 |
-| RAM | 2 GB x2 |
-| SD card | 1 |
-| Lenovo ThinkPad X220 | 1 |
-| USB stick | 1 |
-| Solar panel | 1 |
-| Battery | 1 |
-| LCD display | 1 |
-| Temperature sensor | 2 |
-| Radio transmitter | 2 |
-| Wires | Some |
-
-:::
-
-::::
+# Student Choice (and side rants finale)
