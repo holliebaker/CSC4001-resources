@@ -93,27 +93,34 @@ Credit to Ed Longford for the game structure of which this is loosely based on.
 
 ## Humanity is rebuilding. Unfortunately, you're in charge.
 
+::: columns-2
+::: column
 You've found Hollie's zip lock bag of random components. Against all expectations, some of it actually works.
 
 You have **100 engineering credits** to rebuild your civilisation's technology.
 
 You will need to keep track of your balance and your metrics...
+:::
+::: column
+![](./assets/hollies-ziploc-bag.jpg){width="60%" fig.alt="Ziploc bag containing two 2GB sticks of RAM, some SSD chips, and a Raspberry Pi 4. Pictured next to a roll of white electrical tape, a small screwdriver, pliers, and a Braille frame and stylus."}
+:::
+:::
 
 ## Your civilisation metrics
 
 Your civilisation is measured across five areas.
 
-| Metric | Description |
+-| Metric | Description |
 |---|---|
-| POWER | Electricity and energy |
-| COMPUTE | Processing capability |
+| POWER | Generation and storage of electricity |
+| COMPUTE | Processing capacity |
 | NETWORK | Communications |
-| DATA | Storage and information |
-| SECURITY | Protection and reliability |
+| DATA | How much information can you store |
+| SECURITY | System reliability and resiliance against malicious damage |
 
 Every team starts with **10 system points (SP) to allocate across the metrics**.
 
-- If any metric reaches 0, your civilisation collapses.
+**If any metric reaches 0, your civilisation collapses.**
 
 You will gain and lose points throughout the game.
 
@@ -130,8 +137,9 @@ You will gain and lose points throughout the game.
 | Backup generator | 20 | +2 Power |
 | Security system | 20 | +2 Security |
 | Radio transmitter | 10 | +2 Network |
+| Invest in preventative maintenance | 5 | Gamble |
 
-Each resource can only be purchased once.
+You can only purchase **at most one** of each resource.
 
 Choose your resources wisely.
 
@@ -141,21 +149,29 @@ Your purchases determine your starting point
 
 ### Your equipment is ready. Now make it work...
 
-**Your mission:**
+::: columns-2
+::: column
+**Your mission:** Draw a simple architecture diagram. 
+
 - How will your systems communicate?
 - Where will your data be stored?
 - How will everything receive power?
 - What happens if one component fails?
 
-Draw a simple architecture diagram. Microsoft paint is acceptable. Side quests are allowed!
+Microsoft paint is acceptable. Side quests are encouraged!
 
 You have 10 minutes
+
+:::
+::: column
 
 ### Bonus points - judges will decide
 
 - Working architecture: +1 SP
 - Innovative solution: +1 SP
 - Successful side quest: +1 SP
+:::
+:::
 
 ## ROUND 3 — DISASTER
 
@@ -180,7 +196,7 @@ The die will decide your disaster...
 
 ### Humanity is counting on you
 
-Your original infrastructure is no longer reliable.
+Your original infrastructure is no longer viable.
 
 You may spend any remaining Engineering Credits from Round 1 on repairs.
 
@@ -188,32 +204,28 @@ Choose one option:
 
 1. Emergency recovery (Cost: 10 engineering credits)
 
-2. Preventative investment (Cost: 5 engineering credits)
-
-3. Ignore the problem (Cost: 0 engineering credits)
+2. Ignore the problem (Cost: 0 engineering credits)
 
 ## Results
 
-1. Emergency recovery (Cost: 10 engineering credits)
+2. Preventative investment (if selected earlier)
 - Restore +2 to the affected metric.
 
-2. Preventative investment (Cost: 5 engineering credits)
-- Restore +1 to the affected metric.
+  1. Emergency recovery (Cost: 10 engineering credits)
+  - Restore +1 to the affected metric.
 
-3. Ignore the problem (Cost: 0 engineering credits)
-- Lose another -1 in the affected metric.
+  2. Ignore the problem (Cost: 0 engineering credits)
+  - Lose another -1 in the affected metric.
 
 ## ROUND 5
 
 Good news! Another settlement has contacted you.
 
-They need access to your infrastructure.
+Less good news, they politely demand access to your infrastructure.
 
 You must negotiate with the other engineering teams.
 
-Each team secretly chooses:
-
-COOPERATE or DEFECT
+Each team secretly chooses to **COOPERATE** or **DEFECT**.
 
 ### Cooperation Results
 
@@ -228,9 +240,9 @@ Choose carefully.
 
 ## ROUND 6
 
-### You cannot save everything.
+### It is not possible to save everything
 
-Your energy reserves are critically low. Keeping every system operational will cause a complete collapse.
+Your energy reserves are critically low. Keeping every system operational will cause a complete and catastrophic failure of the entire system.
 
 Your team must decide which systems to prioritise.
 
@@ -246,11 +258,11 @@ However, you must also choose ONE metric to sacrifice:
 
 ## ROUND 7
 
-### Someone has found your weakness
+### An unknown adversory has discovered your weakness
 
 An unknown settlement has contacted you.
 
-They claim to have access to your infrastructure and threaten to destroy your systems unless you meet their demands.
+They claim to have access to your infrastructure and threaten to destroy your systems unless you meet their (this time impolite) demands.
 
 You have three options:
 
@@ -275,16 +287,22 @@ Roll a dice:
 
 Your final score is calculated using:
 
-Total infrastructure metrics + Engineering Credits (ERC)
+Total infrastructure metrics
 
-**Your final score = METRICS + ERC**
+$$
+\mathrm{FinalScore} = \Sigma_i\left(\rm{metrics_i}\right)
+$$
 
 The surviving team with the highest score wins.
 
-## Humanity has survived
+## Humanity has survived {background-color="black" background-image="/assets/bbt.jpg" alt="Inside Bristol Braille workshop in summer." background-size="contain"}
 
-::: notes
-TODO: Add something here
-:::
+Unfortunately.
 
-# Student Choice (and side rants finale)
+## You win...
+
+![An owl riding a donkey!](./assets/owl-donkey.jpg)
+
+# Student Choice (and side rants finale) + Canute Live Disassembly* maybe
+
+* and reassembly? please?
