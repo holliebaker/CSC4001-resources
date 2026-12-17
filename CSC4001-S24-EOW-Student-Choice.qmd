@@ -227,7 +227,7 @@ You must negotiate with the other engineering teams.
 
 Each team secretly chooses to **COOPERATE** or **DEFECT**.
 
-### Cooperation Results
+## Cooperation Results
 
 | Your decision | Other team | Your outcome |
 |---|---|---|
@@ -236,7 +236,18 @@ Each team secretly chooses to **COOPERATE** or **DEFECT**.
 | Defect | Cooperate | +3 SP |
 | Defect | Defect | -1 Security, +1 SP |
 
-Choose carefully.
+## More than two teams results
+
+- If all teams cooperate: +1 Network, +2 SP
+- If at least one team defects and at least one cooperates:
+  - Cooperaters: -2 network
+  - Defecters: **fight**.
+
+### The fight
+
+- Highest bidder wins, all points bid are lost
+  - Losers: -2 network
+  - Winner: +3 SP
 
 ## ROUND 6
 
