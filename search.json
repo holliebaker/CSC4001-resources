@@ -4820,7 +4820,21 @@
     "href": "CSC4001-S24-EOW-Student-Choice.html#round-5",
     "title": "Reboot Game & Student Choice",
     "section": "ROUND 5",
-    "text": "ROUND 5\nGood news! Another settlement has contacted you.\nLess good news, they politely demand access to your infrastructure.\nYou must negotiate with the other engineering teams.\nEach team secretly chooses to COOPERATE or DEFECT.\nCooperation Results\n\n\n\nYour decision\nOther team\nYour outcome\n\n\n\n\nCooperate\nCooperate\n+1 Network, +2 SP\n\n\nCooperate\nDefect\n-2 Network\n\n\nDefect\nCooperate\n+3 SP\n\n\nDefect\nDefect\n-1 Security, +1 SP\n\n\n\nChoose carefully."
+    "text": "ROUND 5\nGood news! Another settlement has contacted you.\nLess good news, they politely demand access to your infrastructure.\nYou must negotiate with the other engineering teams.\nEach team secretly chooses to COOPERATE or DEFECT."
+  },
+  {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#cooperation-results",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#cooperation-results",
+    "title": "Reboot Game & Student Choice",
+    "section": "Cooperation Results",
+    "text": "Cooperation Results\n\n\n\nYour decision\nOther team\nYour outcome\n\n\n\n\nCooperate\nCooperate\n+1 Network, +2 SP\n\n\nCooperate\nDefect\n-2 Network\n\n\nDefect\nCooperate\n+3 SP\n\n\nDefect\nDefect\n-1 Security, +1 SP"
+  },
+  {
+    "objectID": "CSC4001-S24-EOW-Student-Choice.html#more-than-two-teams-results",
+    "href": "CSC4001-S24-EOW-Student-Choice.html#more-than-two-teams-results",
+    "title": "Reboot Game & Student Choice",
+    "section": "More than two teams results",
+    "text": "More than two teams results\n\nIf all teams cooperate: +1 Network, +2 SP\nIf at least one team defects and at least one cooperates:\n\nCooperaters: -2 network\nDefecters: fight.\n\n\nThe fight\n\nHighest bidder wins, all points bid are lost\n\nLosers: -2 network\nWinner: +3 SP"
   },
   {
     "objectID": "CSC4001-S24-EOW-Student-Choice.html#round-6",
